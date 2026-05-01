@@ -14,6 +14,8 @@ function App() {
       const permission = await Notification.requestPermission();
 
       if (permission === 'granted') {
+
+
         console.log('Notification permission granted.');
         const generatedToken = await getToken(messaging, {
           vapidKey: 'BMMXB32couXrbKnk_xDh7RvjdiXjTPv90w2Ek05o8N-BANhTBGHa5tXRvgUsd0xwORBvCNgOUZQTj5M_V39g3Fo',
